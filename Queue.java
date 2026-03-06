@@ -10,17 +10,14 @@ public class Queue<T> extends SLL<T> implements QueueADT<T> {
      * @param value element to add
      */
     public void enqueue(T value) { 
-        NodeSL<T> newNode = new NodeSL<T>(value, null); 
-        this.getNode(this.size() - 1).setNext(newNode); //check if this is right
+        this.addLast(value);
     }
 
     /** Remove head item from the queue
      * @return element at head of queue 
      */
     public T dequeue() {
-        NodeSL<T> oldHead = this.head;
-        this.head = this.head.getNext();
-        return oldHead.getData();
+        return this.removeFirst();
     }
 
     /** Returns head item from the queue without removing

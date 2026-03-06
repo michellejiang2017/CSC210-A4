@@ -8,16 +8,13 @@ public class Stack<T> extends SLL<T> implements StackADT<T> {
      * @param value element to add 
      */
     public void push(T value) { 
-        NodeSL<T> newNode = new NodeSL<T>(value, this.head); 
-        this.head = newNode;
+        this.addFirst(value);
     }
 
     /** Remove top item from the stack
      * @return element at top of stack */
     public T pop() { 
-            NodeSL<T> oldHead = this.head;
-            this.head = this.head.getNext();
-            return oldHead.getData(); 
+            return this.removeFirst();
     }
 
     /** Returns top item from the stack without removing

@@ -223,7 +223,7 @@ class SLL<T> implements Iterable<T> {
      */
     public T removeFirst() { 
         if (this.head == null) { 
-            throw new IllegalStateException();
+            throw new IllegalArgumentException();
         }
         T data = this.head.getData();
         this.head = this.head.getNext();
