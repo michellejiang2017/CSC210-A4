@@ -3,7 +3,6 @@
  * CalculatePostfix.java
  * This class contains a method to evaluate a postfix expression represented as a queue of tokens. The tokens can be either Double values or Character operators (+, -, *, /). The method processes the tokens in order, using a stack to keep track of operands. When an operator is encountered, it pops the top two operands from the stack, applies the operator, and pushes the result back onto the stack. At the end of processing, there should be exactly one value left on the stack, which is the final result of the expression.
  * @author Michelle Jiang
- * @date 2026-03-05
  */
 public class CalculatePostfix {
 
@@ -52,6 +51,11 @@ public class CalculatePostfix {
         }
         return stack.peek();
     }
+
+    /**
+     * Main method for testing the postfixToResult method. It reads a postfix expression from a file, evaluates it using the postfixToResult method, and prints the result.
+     * @param args
+     */
     public static void main(String[] args) {
         Queue<Object> tokens = Tokenizer.readTokens("2 5 + 5 *");
         Double result = postfixToResult(tokens);
