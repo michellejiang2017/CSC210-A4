@@ -54,7 +54,7 @@ public class CalculatePostfix {
 
     /**
      * Main method for testing the postfixToResult method. It reads a postfix expression from a file, evaluates it using the postfixToResult method, and prints the result.
-     * @param args
+     * @param args command line arguments 
      */
     public static void main(String[] args) {
         Queue<Object> tokens = Tokenizer.readTokens("2 5 + 5 *");
